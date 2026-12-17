@@ -259,6 +259,28 @@ canvas{max-width:100%!important}
 #cardIndicadores .cartao .emoji{font-size:20px}
 #cardIndicadores .cartao h3{font-size:14px;margin:3px 0}
 #cardIndicadores .cartao .numero{font-size:24px}
+
+/* ===== Mobile: menu compacto no topo (correcao 17/12/2026) ===== */
+@media(max-width:900px){
+  .logo{flex-direction:row;justify-content:center;align-items:center;gap:10px;padding:2px 0 8px;text-align:left}
+  .logo .icone-logo{width:40px;height:40px;font-size:20px;border-width:2px;flex-shrink:0}
+  .logo h1{font-size:16px;margin:0}
+  .logo p{font-size:11px;margin:0}
+  aside nav{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:8px 2px 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  aside nav::-webkit-scrollbar{display:none}
+  aside nav .menu-grupo{display:none}
+  aside nav button{flex:0 0 auto;width:auto;white-space:nowrap;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.09)}
+  aside nav button.ativo{background:linear-gradient(135deg,#dda79e,#d29a90,#c98a80);color:#202124}
+}
+@media(max-width:900px){
+  .kpi{padding:13px;gap:10px}
+  .kpi .icone{width:44px;height:44px;font-size:22px}
+  .kpi .valor{font-size:19px}
+}
+@media(max-width:560px){
+  .kpis{grid-template-columns:1fr}
+  .kpi .valor{font-size:21px}
+}
 </style>
 </head>
 <body>
